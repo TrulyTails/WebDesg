@@ -1,0 +1,94 @@
+
+body{
+    /*background: linear-gradient(rgb(10, 19, 8), rgb(29, 2, 72));*/
+    background-color: rgb(10, 19, 8);
+    background-image: url(https://fastly.picsum.photos/id/11/2500/1667.jpg?hmac=xxjFJtAPgshYkysU_aqx2sZir-kIOjNR9vx0te7GycQ);
+}
+
+
+span {
+    font-size: 26px;
+    color: rgb(103, 180, 103);
+}
+
+h2{
+    text-align: center;
+    color: rgb(221, 220, 220) ;
+}
+
+h1{
+    text-align:center;
+    font-size: 34px
+}
+
+test{
+    text-align: left;
+    font-family: "King", cursive;
+    color: rgb(136, 171, 140);
+}
+
+
+div{
+    color: white;
+}
+
+.hobby1, .hobby2{
+    .hobby1{z-index: 1;}
+    .hobby2{z-index: 2;}
+
+    font-size: 26px;
+    padding-left: 9px;
+    padding-right: -5px;
+     
+ font-family: "Google", sans-serif;
+
+ color: rgb(136, 171, 140);
+ background-color: rgb(36, 25, 7);
+
+ 
+  font-weight: 400;
+  font-style: normal;
+
+  width: 225px;
+
+
+  float: right;
+  clear: right;
+
+  margin-bottom: 1em;
+  margin-top: 1em;
+
+}
+
+
+
+
+
+ /* Font styles */
+.mcFont { font-family: 'Minecraft', sans-serif; font-weight: 400; }                                         
+.king { font-family: "King", cursive; font-weight: 400; font-style: normal; }
+.google-sans { font-family: "Google", sans-serif; font-optical-sizing: auto; font-weight: 400; font-style: normal; font-variation-settings: "slnt" 0, "wdth" 100, "ROND" 0;}
+
+
+
+/*
+:root {
+  --bg-color: #0d1117;
+  --accent-glow: rgba(88, 166, 255, 0.15);
+
+}
+
+body {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+  justify-content: space-between;
+  padding: 2rem;
+  background-image: radial-gradient(circle at 50% 30%, var(--accent-glow) 0%, transparent 60%);
+}
+*/
+
+
+
+
+
+

@@ -1,0 +1,19 @@
+body {
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: hsl(32, 35.43%, 49.8%); 
+      margin: 0;
+      padding: 16px 24px;
+
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    div {
+      height: 100vh;
+      background-color: hsl(52, 94%, 94%);
+      background-image: linear-gradient(to bottom, hsl(32, 35%, 50%) 0%, hsl(52, 94%, 94%) 100%);
+    }

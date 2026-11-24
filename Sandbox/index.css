@@ -1,0 +1,6 @@
+
+div { 
+    background-color: hsl(52, 94%, 94%);
+    background-image: linear-gradient(to bottom, hsl(32, 35%, 50%) 0%, hsl(52, 94%, 94%) 100%);
+}
+
