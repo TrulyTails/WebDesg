@@ -48,6 +48,7 @@ body {
     .main-body-text{
       font-family: "Google Sans Flex",sans-serif;
       text-align: center;
+      color: rgb(212, 224, 213);
       font-size: 150%;
       background-color: #283618;
       margin: 10vh;
