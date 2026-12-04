@@ -3,32 +3,44 @@ body {
       min-height: 100vh;
       margin: 0;
       background-repeat: no-repeat;
+       height: 100vh;
+      background-color: hsl(52, 94%, 94%);
+      background-image: linear-gradient(to bottom, hsl(32, 35%, 50%) 0%, hsl(52, 94%, 94%) 25%);
     }
 
     header {
-      background-color: hsl(32, 35.43%, 49.8%); 
-      
-      width: 100%;
-      height: 24vh;
-      
-      box-sizing: border-box;
+      background-color: hsl(32, 35.43%, 49.8%);
+  width: 100%;
+  /* min-height lets the header grow if buttons ever wrap on small screens */
+  box-sizing: border-box;
+
+  display: grid;
+  /* Automatically fits as many equal 175px buttons as the screen allows */
+  grid-template-columns: repeat(auto-fit, minmax(140px, 175px));
+  /* Evenly distributes space across any display width */
+  justify-content: space-evenly;
+  align-content: start;
+  gap: 20px;
+  padding: 12px 4%;
+
+ 
+
     }
 
     h1{
       text-align: center;
       font-family: "King",cursive;
-      font-size: 52px;
+  font-size: clamp(32px, 5vw, 52px);
     }
 
     button{
-      background-color: #606c38;
-      border-radius: 16rem;
-      border-color: #283618;
-      font-size: 24px;
-      border:none;
-
-      margin: 25px;
-      padding: 15px;
+  background-color: #606c38;
+  border-radius: 16rem;
+  font-size: clamp(18px, 2vw, 24px);
+  border: none;
+  padding: 15px;
+  direction: ltr;
+  cursor: pointer;
 
     }
     button:hover{
@@ -39,21 +51,21 @@ body {
      
     }
 
-    body {
-      height: 100vh;
-      background-color: hsl(52, 94%, 94%);
-      background-image: linear-gradient(to bottom, hsl(32, 35%, 50%) 0%, hsl(52, 94%, 94%) 50%);
-    }
 
     .main-body-text{
       font-family: "Google Sans Flex",sans-serif;
       text-align: center;
       color: rgb(212, 224, 213);
-      font-size: 150%;
+      font-size: clamp(18px, 2.2vw, 24px);
       background-color: #283618;
       margin: 10vh;
       margin-left: 10%;
       margin-right: 10%;
+      width: min(80%, 900px);
+      box-sizing: border-box;
+  padding: 24px;
+  margin: 40px auto;
+  
     }
 
 
