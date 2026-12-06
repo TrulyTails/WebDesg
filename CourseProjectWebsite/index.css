@@ -1,4 +1,4 @@
-body {
+  body {
       min-height: 100vh;
       margin: 0;
       background-repeat: no-repeat;
@@ -6,7 +6,7 @@ body {
       background-image: linear-gradient(to bottom, hsl(32, 35%, 50%) 0%, hsl(52, 94%, 94%) 25%);
     }
 
-    header {
+  header {
     background-color: hsl(32, 35.43%, 49.8%);
     width: 100%;
     box-sizing: border-box;
@@ -19,15 +19,14 @@ body {
 
     }
 
-    h1{
+  h1{
       text-align: center;
       font-family: "King",cursive;
       font-size: clamp(32px, 5vw, 52px);
     }
 
   
-
-    .h3{
+  .h3{
     font-size: clamp(20px, 2.2vw, 28px);
     text-align: center;
     color: rgb(212, 224, 213);
@@ -38,7 +37,7 @@ body {
     width: min(70%, 800px);
     }
 
-    button{
+  button{
     background-color: #606c38;
     border-radius: 16rem;
     font-size: clamp(18px, 2vw, 24px);
@@ -46,16 +45,15 @@ body {
     padding: 15px;
     direction: ltr;
     cursor: pointer;
-    } button:hover{
+  } button:hover{
       color: white; 
       background-color: #283618;
       border-radius: 16px;
-      border-color: #606c38;
-    
+      border-color: #606c38; 
     }
 
 
-    .main-body-text{
+  .main-body-text{
       font-family: "Google Sans Flex",sans-serif;
       text-align: left;
       color: rgb(212, 224, 213);
@@ -70,14 +68,14 @@ body {
   
     }
     
-    .font-class{
+  .font-class{
       font-family: "Google Sans Flex",sans-serif;
       text-align: left;
       color: rgb(212, 224, 213);
       font-size: clamp(14px, 2.2vw, 18px);
     }
 
-      .listed-text{
+  .listed-text{
       font-family: "Google Sans Flex",sans-serif;
       text-align: left;
       color: rgb(212, 224, 213);
@@ -92,9 +90,7 @@ body {
   
     }
 
-
-
-    .about-flex-left{
+  .about-flex-left{
       display: flex;
       flex-direction: row;
       text-align: left;
@@ -113,7 +109,7 @@ body {
 
     }
 
-    .about-flex-right{
+  .about-flex-right{
       display: flex;
       flex-direction: row;
       text-align: left;
@@ -130,14 +126,14 @@ body {
 
     }
 
-    .image-of-me-container{
+  .image-of-me-container{
       display: flex;
       justify-content: center;
       max-width: 100%;
       flex-shrink: 0;
     }
 
-    .flex-container{
+  .flex-container{
       display:flex;
       align-items: flex-start;
       justify-content: center;
@@ -145,45 +141,53 @@ body {
       padding: 0 5%;
     }
 
-.hobby-containers{
-  display: flex;
-  flex-direction: column;
-}
+  .hobby-containers{
+      display: flex;
+      flex-direction: column;
+    }
   .hobby-header{
       text-align: center;
       font-family: "King",cursive;
       font-size: clamp(12px, 20vw, 18px);
       margin: 0 0 6px 0;
     }
-    .hobby-style{
-    width: fit-content;
-    padding: 4px;
-    margin: 1%;
-    background-color: #283618;
+  .hobby-style{
+      width: fit-content;
+      padding: 4px;
+      margin: 1%;
+      background-color: #283618;
     }
-.hobby-1{
-  overflow-wrap: break-word;
-  max-width: 25%;
-  float: left;
-}
-.hobby-2{
-  margin-top: -3%;
 
-max-width: 25%;
-float: right;
-}
-.hobby-3{
-  position: relative;
-  top: 45px;
-margin-left: 35%;
-max-width: 35%;
-}
-.hobby-4{
-margin-top: 5%;
-margin-left: 20%;
-margin-bottom: 10px;
-max-width: 30%;
-}
+  .hobby-1{
+      overflow-wrap: break-word;
+      max-width: 25%;
+      float: left;
+    }
+  .hobby-2{
+      margin-top: -3%;
+      max-width: 25%;
+      float: right;
+    }
+  .hobby-3{
+      position: relative;
+      top: 45px;
+      margin-left: 35%;
+      max-width: 35%;
+    }
+  .hobby-4{
+    margin-top: 5%;
+    margin-left: 20%;
+    margin-bottom: 10px;
+    max-width: 30%;
+    }
+
+  .contact-container{
+     display: grid;
+
+    }
+  .contact-item{
+
+    }  
 
      /* Font styles */
 .mcFont { font-family: 'Minecraft', sans-serif; font-weight: 400; }                                         
