@@ -182,13 +182,25 @@
     }
 
   .contact-container{
+    place-items: center;
      display: grid;
-
+     grid-template-columns: repeat(2, auto);
+     
     }
   .contact-item{
-
+    text-align: center;
+    min-width: 45%;
+    margin: 1%;
+    margin-bottom: 5%;
+    padding: 18px;
+    width: max-content;
+    background-color: #283618;
     }  
 
+    .select-only {
+  user-select: all;
+  cursor: pointer;
+}
      /* Font styles */
 .mcFont { font-family: 'Minecraft', sans-serif; font-weight: 400; }                                         
 .king { font-family: "King", cursive; font-weight: 400; font-style: normal; }
