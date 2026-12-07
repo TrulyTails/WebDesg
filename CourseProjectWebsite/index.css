@@ -90,7 +90,7 @@
 
   .about-flex-left{
       display: flex;
-      flex-direction: row;
+      flex-direction: column;
       text-align: left;
       background-color: #283618;
 
@@ -109,7 +109,7 @@
 
   .about-flex-right{
       display: flex;
-      flex-direction: row;
+      flex-direction: column;
       text-align: left;
       background-color: #283618;
 
@@ -129,6 +129,9 @@
       justify-content: center;
       max-width: 100%;
       flex-shrink: 0;
+      padding: 0.5%;
+      background-color: #131a0b;
+      margin-bottom: 1%;
     }
 
   .flex-container{
